@@ -8,7 +8,7 @@ tags: [network-topology, vlan-design, network-security, unifi-networking]
 
 Comprehensive network topology design for home lab infrastructure with security-focused VLAN segmentation and traffic controls.
 
-## 🌐 Network Overview
+## Network Overview
 
 ### Design Principles
 
@@ -40,7 +40,7 @@ UniFi Dream Machine Pro
         └── Ports 7-8: Additional Equipment
 ```
 
-## 🏷️ VLAN Design
+## VLAN Design
 
 ### Fall River Site Configuration
 
@@ -224,7 +224,7 @@ UniFi Dream Machine Pro
 - Regular backup and disaster recovery
 - Performance monitoring and alerting
 
-## 🔥 Firewall Rules
+## Firewall Rules
 
 ### Inter-VLAN Communication Matrix
 
@@ -280,7 +280,7 @@ allow from 192.168.127.0/24 to 192.168.103.0/24 port 53,389,443
 allow from 192.168.127.0/24 to any port 80,443,53 # Internet for updates
 ```
 
-## 📡 Wireless Network Design
+## Wireless Network Design
 
 ### Access Point Placement
 
@@ -314,7 +314,7 @@ Each AP broadcasts:
 | HomeNet-Guest | 104 | WPA3-PSK + Captive Portal | Guest access |
 | HomeNet-VPN | 105 | WPA3-Enterprise | VPN client access |
 
-## 🔄 Traffic Flow Patterns
+## Traffic Flow Patterns
 
 ### Typical Traffic Flows
 
@@ -355,7 +355,7 @@ Each AP broadcasts:
 - **Proxmox HA** - For VM failover
 - **UniFi Load Balancing** - For wireless clients
 
-## 📊 Monitoring and Visibility
+## Monitoring and Visibility
 
 ### Network Monitoring Points
 
@@ -371,7 +371,7 @@ Each AP broadcasts:
 - **Error Rates** - Packet loss and retransmissions
 - **Security Events** - Blocked connections and intrusions
 
-## 🔧 Implementation Notes
+## Implementation Notes
 
 ### Fall River Site Specifics
 

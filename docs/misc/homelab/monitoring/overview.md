@@ -8,7 +8,7 @@ tags: [monitoring, prometheus, grafana, loki, observability, alerting]
 
 Enterprise-grade monitoring and observability stack for home lab infrastructure with metrics, logs, and alerting.
 
-## 🎯 **Monitoring Architecture Overview**
+## **Monitoring Architecture Overview**
 
 ### Core Components
 
@@ -71,7 +71,7 @@ Data Collection and Processing:
                     └─────────────────────────┘
 ```
 
-## 📊 **Prometheus Configuration**
+## **Prometheus Configuration**
 
 ### Server Installation and Setup
 
@@ -515,7 +515,7 @@ from_name = Grafana
 }
 ```
 
-## 📝 **Loki Log Aggregation**
+## **Loki Log Aggregation**
 
 ### Loki Installation
 
@@ -640,7 +640,7 @@ scrape_configs:
           __path__: /var/log/bind/*log
 ```
 
-## 🚨 **Alertmanager Configuration**
+## **Alertmanager Configuration**
 
 ### Alertmanager Installation and Setup
 

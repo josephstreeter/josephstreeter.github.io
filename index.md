@@ -8,63 +8,24 @@ Welcome to my personal technical documentation site. This contains guides, confi
 
 ## Quick Navigation
 
-### [Enterprise Services](docs/services/index.md)
-
-Administration of Enterprise Services
-
-- Active Directory, Exchange
-
-### [Development](docs/development/index.md)
-
-Tools and workflows for software development
-
-- Git, VS Code, Regular Expressions
-
-### [Infrastructure](docs/infrastructure/index.md)
-
-Server management and infrastructure as code
-
-- Terraform, Proxmox, SSH
-
-### [Networking](docs/infrastructure/networking/index.md)
-
-Network configuration and management
-
-- Unifi network equipment
-
-### [Personal](docs/personal/index.md)
-
-Hobbies and personal interests
-
-- Photography
-
-### [Miscellatious](docs/misc/index.md)
-
-Things that just don't fit anywhere else
-
-- Home Assistant, Cuddeback cameras
+| | |
+| --- | --- |
+| [Enterprise Services](services/index.md) | Administration of Enterprise Services (Active Directory, Exchange) |
+| [Development](development/index.md) | Tools and workflows for software development (Git, VS Code, Regular Expressions) |
+| [Infrastructure](infrastructure/index.md) | Server management and infrastructure as code (Terraform, Proxmox, SSH) |
+| [Networking](infrastructure/networking/index.md) | Network configuration and management (Unifi network equipment) |
+| [Personal](personal/index.md) | Hobbies and personal interests (Photography, vehicles, cooking) |
+| [Miscellanious](misc/index.md) | Things that just don't fit anywhere else (Home Automation, Trail cameras) |
 
 ## Popular Pages
 
-- [Git Configuration](docs/development/git/configuration.md)
-- [SSH Setup](docs/security/ssh/index.md)
-- [VS Code for PowerShell](docs/development/vscode/index.md)
-- [Terraform with Proxmox](docs/infrastructure/terraform/solutions/kubernetes-cluster-proxmox.md)
+- [Git Configuration](development/git/configuration.md)
+- [SSH Setup](security/ssh/index.md)
+- [VS Code for PowerShell](development/vscode/index.md)
+- [Terraform with Proxmox](infrastructure/terraform/proxmox.md)
 
 ## Recent Updates
 
 - Updated SSH documentation with improved examples
 - Added Terraform best practices
 - Expanded VS Code snippets collection
-
-## Technical Details
-
-Written in markdown and served up with docfx and hosted on GitHub Pages. The site itself is something of an experiment as I play with these technologies and try out different things.
-
-Refer to following resources to learn more:
-
-- [Github Pages](https://pages.github.com/index.md)
-- [Markdown](http://daringfireball.net/projects/markdown/index.md)
-- [Into to DocFX - Microsoft Learn](https://learn.microsoft.com/en-us/shows/on-dotnet/intro-to-docfx)
-- [DocFX - Github](https://github.com/dotnet/docfx)
-- [DocFX](https://dotnet.github.io/docfx/docs/basic-concepts.html)

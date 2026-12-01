@@ -8,7 +8,7 @@ tags: [hardware-requirements, mini-pc-cluster, network-hardware, storage-plannin
 
 Complete hardware selection and setup guide for building a production-ready home lab with enterprise features on a budget.
 
-## 🖥️ **Compute Infrastructure**
+## **Compute Infrastructure**
 
 ### Mini PC Cluster Specifications
 
@@ -74,7 +74,7 @@ Typical VM Allocations:
 - **Throughput** - 200MB/s+ for file operations
 - **Latency** - <10ms for interactive applications
 
-## 🌐 **Network Infrastructure**
+## **Network Infrastructure**
 
 ### UniFi Equipment Selection
 
@@ -123,7 +123,7 @@ UDM Pro (Router/Firewall/Controller)
 - **Cable management** with proper labeling
 - **Spare capacity** for 50% growth
 
-## 💾 **Storage Solutions**
+## **Storage Solutions**
 
 ### NAS Configuration
 
@@ -166,7 +166,7 @@ NAS Services:
 └── Backup targets for VMs
 ```
 
-## ⚡ **Power and Cooling**
+## **Power and Cooling**
 
 ### Power Requirements
 
@@ -252,23 +252,23 @@ Rack Unit Allocation:
  34U ├─────────────────────┤
      │   Switch USW-24     │
  33U ├─────────────────────┤
-     │     UDM Pro        │
+     │     UDM Pro         │
  32U ├─────────────────────┤
      │   Shelf (Mini PCs)  │
  31U ├─────────────────────┤
      │   Shelf (Mini PCs)  │
  30U ├─────────────────────┤
-     │      NAS Unit      │
+     │      NAS Unit       │
  29U ├─────────────────────┤
-     │    UPS Battery     │
+     │    UPS Battery      │
  28U ├─────────────────────┤
-     │     UPS Unit       │
+     │     UPS Unit        │
  27U ├─────────────────────┤
-     │   Cable Mgmt       │
+     │   Cable Mgmt        │
   1U └─────────────────────┘
 ```
 
-## 💰 **Budget Planning**
+## **Budget Planning**
 
 ### Cost Breakdown by Phase
 

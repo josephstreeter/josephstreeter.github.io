@@ -8,7 +8,7 @@ tags: [dns-server, bind9, dns-configuration, network-infrastructure]
 
 Comprehensive DNS infrastructure setup for home lab environments with enterprise-grade features and security.
 
-## 🎯 **DNS Architecture Overview**
+## **DNS Architecture Overview**
 
 ### Design Goals
 
@@ -483,7 +483,7 @@ for server in "${DNS_SERVERS[@]}"; do
 done
 ```
 
-## 🛠️ **Maintenance and Operations**
+## **Maintenance and Operations**
 
 ### Zone Management Scripts
 

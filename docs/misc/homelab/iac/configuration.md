@@ -8,7 +8,7 @@ tags: [infrastructure-as-code, terraform, ansible, automation, configuration-man
 
 Complete Infrastructure as Code implementation for home lab using Terraform for provisioning and Ansible for configuration management.
 
-## 🎯 **IaC Strategy Overview**
+## **IaC Strategy Overview**
 
 ### Tool Selection and Responsibilities
 
@@ -28,7 +28,7 @@ Complete Infrastructure as Code implementation for home lab using Terraform for 
 - **Security** - Secrets management and least privilege
 - **Disaster Recovery** - Complete infrastructure rebuild capability
 
-## 🏗️ **Terraform Configuration**
+## **Terraform Configuration**
 
 ### Project Structure
 
@@ -215,7 +215,7 @@ variable "default_storage" {
 }
 ```
 
-## 🤖 **Ansible Configuration**
+## **Ansible Configuration**
 
 ### Inventory Structure
 
@@ -479,7 +479,7 @@ homelab-ansible/
     dest: /etc/apt/apt.conf.d/50unattended-upgrades
 ```
 
-## 🔄 **CI/CD Pipeline**
+## **CI/CD Pipeline**
 
 ### GitHub Actions Workflow
 
@@ -685,7 +685,7 @@ echo "Deployment to ${ENVIRONMENT} completed successfully!"
 
 > **💡 Pro Tip**: Start with simple configurations and gradually add complexity. Use version control for all configurations and test changes in a development environment first.
 
-## 🐳 **Docker and Container Management**
+## **Docker and Container Management**
 
 ### Docker Installation and Configuration
 

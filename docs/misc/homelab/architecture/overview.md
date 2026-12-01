@@ -8,7 +8,7 @@ tags: [homelab-architecture, system-design, virtualization, infrastructure]
 
 Comprehensive architecture overview for a home lab environment designed for learning, development, and experimentation with enterprise technologies.
 
-## 🏗️ **Architecture Principles**
+## **Architecture Principles**
 
 ### Design Philosophy
 
@@ -26,7 +26,7 @@ Comprehensive architecture overview for a home lab environment designed for lear
 - **Automation** - Infrastructure as Code for reproducibility
 - **Cost Efficiency** - Maximize learning value per dollar spent
 
-## 🏠 **Overall System Architecture**
+## **Overall System Architecture**
 
 ### Three-Tier Architecture
 
@@ -92,7 +92,7 @@ UniFi Dream Machine Pro (Firewall/Router)
         └── Development Environments
 ```
 
-## 🖥️ **Compute Architecture**
+## **Compute Architecture**
 
 ### Proxmox Cluster Design
 
@@ -126,7 +126,7 @@ Shared Storage (NAS):
 | Development Environment | 4-8 | 8-16 | 200-500 | Medium |
 | Testing/Lab VMs | 1-2 | 2-4 | 50-100 | Low |
 
-## 🛡️ **Security Architecture**
+## **Security Architecture**
 
 ### Defense in Depth Strategy
 
@@ -166,7 +166,7 @@ Isolated Zone (IoT/Testing)
 └── Guest Networks
 ```
 
-## 📊 **Data Architecture**
+## **Data Architecture**
 
 ### Storage Strategy
 
@@ -189,7 +189,7 @@ Application Data → Local Storage → NAS Storage
             Monitoring ← Log Collection → SIEM Analysis
 ```
 
-## 🔄 **Deployment Architecture**
+## **Deployment Architecture**
 
 ### Infrastructure as Code Pipeline
 
@@ -217,7 +217,7 @@ Health Checks & Validation
 - **Monitoring** - Automated alerting and health checks
 - **Backup** - Scheduled backup jobs with verification
 
-## 📈 **Scaling Considerations**
+## **Scaling Considerations**
 
 ### Horizontal Scaling
 
@@ -233,7 +233,7 @@ Health Checks & Validation
 - **Network** - Upgrade to faster switches and connections
 - **Compute** - More powerful mini-PCs for compute-intensive workloads
 
-## 🎯 **Learning Outcomes**
+## **Learning Outcomes**
 
 This architecture provides hands-on experience with:
 
