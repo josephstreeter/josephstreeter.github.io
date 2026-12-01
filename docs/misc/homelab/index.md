@@ -8,30 +8,30 @@ tags: [homelab, proxmox, infrastructure-as-code, virtualization, docker, kuberne
 
 A comprehensive home lab environment designed for learning, development, and experimentation with enterprise technologies while maintaining simplicity and cost-effectiveness.
 
-## 🎯 **Quick Navigation**
+## **Quick Navigation**
 
-### 🏗️ **Architecture & Design**
+### **Architecture & Design**
 
 - [**Architecture Overview**](architecture/overview.md) - Complete system architecture and design principles
 - [**Network Topology**](architecture/network-topology.md) - Network design and segmentation
 
-### 🖥️ **Physical Infrastructure**
+### **Physical Infrastructure**
 
 - [**Hardware Requirements & Setup**](hardware/requirements.md) - Mini-PC cluster, network equipment, and setup guide
 
-### ⚙️ **Core Services**
+### **Core Services**
 
 - [**DNS Configuration**](services/dns-configuration.md) - BIND9 DNS setup with high availability and security
 
-### 🚀 **Infrastructure as Code**
+### **Infrastructure as Code**
 
 - [**Configuration Management**](iac/configuration.md) - Terraform and Ansible automation with CI/CD pipelines
 
-### 📊 **Monitoring & Security**
+### **Monitoring & Security**
 
 - [**Monitoring Stack Overview**](monitoring/overview.md) - Prometheus, Grafana, Loki, and Alertmanager setup
 
-## 🏠 **Home Lab Philosophy**
+## **Home Lab Philosophy**
 
 ### Core Principles
 
@@ -49,7 +49,7 @@ A comprehensive home lab environment designed for learning, development, and exp
 - **Automation** - Infrastructure as Code and GitOps workflows
 - **Monitoring** - Comprehensive observability and alerting
 
-## 📊 **Infrastructure Overview**
+## **Infrastructure Overview**
 
 ### Physical Layer
 
@@ -129,7 +129,7 @@ Proxmox Cluster (4 Nodes)
 - **iTop** - IT service management platform
 - **Home Assistant** - Home automation hub
 
-## 📋 **Implementation Phases**
+## **Implementation Phases**
 
 ### Phase 1: Foundation (Weeks 1-2)
 
@@ -159,7 +159,7 @@ Proxmox Cluster (4 Nodes)
 3. **Home Automation** - Home Assistant integration
 4. **Specialized Services** - Additional Docker services
 
-## 🚀 **Getting Started**
+## **Getting Started**
 
 ### Prerequisites
 
@@ -176,7 +176,7 @@ Proxmox Cluster (4 Nodes)
 3. **[DNS Configuration](services/dns-configuration.md)** - Essential service deployment
 4. **[Monitoring Setup](monitoring/overview.md)** - Observability and alerting
 
-## 📚 **Learning Objectives**
+## **Learning Objectives**
 
 This home lab provides hands-on experience with:
 
