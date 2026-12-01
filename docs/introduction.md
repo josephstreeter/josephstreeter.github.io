@@ -4,41 +4,14 @@ Welcome to my personal technical documentation site. This contains guides, confi
 
 ## Quick Navigation
 
-### 🏗️ [Enterprise Services](services/index.md)
-
-Administration of Enterprise Services
-
-- Active Directory, Exchange
-
-### 🛠️ [Development](development/index.md)
-
-Tools and workflows for software development
-
-- Git, VS Code, Regular Expressions
-
-### 🏗️ [Infrastructure](infrastructure/index.md)
-
-Server management and infrastructure as code
-
-- Terraform, Proxmox, SSH
-
-### 🌐 [Networking](infrastructure/networking/index.md)
-
-Network configuration and management
-
-- Unifi network equipment
-
-### 📸 [Personal](personal/index.md)
-
-Hobbies and personal interests
-
-- Photography
-
-### 🌐 [Miscellatious](misc/index.md)
-
-Things that just don't fit anywhere else
-
-- Home Assistant, Cuddeback cameras
+| | |
+| --- | --- |
+| [Enterprise Services](services/index.md) | Administration of Enterprise Services (Active Directory, Exchange) |
+| [Development](development/index.md) | Tools and workflows for software development (Git, VS Code, Regular Expressions) |
+| [Infrastructure](infrastructure/index.md) | Server management and infrastructure as code (Terraform, Proxmox, SSH) |
+| [Networking](infrastructure/networking/index.md) | Network configuration and management (Unifi network equipment) |
+| [Personal](personal/index.md) | Hobbies and personal interests (Photography, vehicles, cooking) |
+| [Miscellanious](misc/index.md) | Things that just don't fit anywhere else (Home Automation, Trail cameras) |
 
 ## Popular Pages
 
