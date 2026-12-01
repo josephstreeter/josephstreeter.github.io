@@ -20,6 +20,8 @@ AI image generation models use diffusion processes or transformer architectures 
 - **Model capabilities and limitations**
 - **Negative prompts** (what to avoid)
 
+---
+
 ## Core Prompt Structure
 
 Effective prompts follow a structured format:
@@ -35,6 +37,8 @@ A majestic red dragon perched on a mountain peak, wings spread wide,
 overlooking a medieval castle at sunset, fantasy art style, dramatic 
 golden hour lighting, cinematic composition, 8K resolution, highly detailed
 ```
+
+---
 
 ## Describing Subjects in Detail
 
@@ -306,6 +310,8 @@ A knight in intricately detailed plate armor with every rivet and scratch visibl
 
 ![knight](/images/ai/knight.png)
 
+---
+
 ## Style Categories
 
 ### Photorealistic Styles
@@ -398,6 +404,8 @@ A knight in intricately detailed plate armor with every rivet and scratch visibl
 - Use cases: Nostalgic themes, retro aesthetics, period pieces
 - Example: "Retro 1980s style poster, neon grid, sunset gradient, synthwave aesthetic, VHS quality"
 
+---
+
 ## Lighting Techniques
 
 Lighting dramatically impacts mood and quality:
@@ -431,6 +439,8 @@ Lighting dramatically impacts mood and quality:
 - **Neon Lighting**: Colorful artificial lights
   - Keywords: `neon lighting`, `cyberpunk`, `glowing signs`, `colorful reflections`
 
+---
+
 ## Camera & Composition Terms
 
 ### Lens Types
@@ -462,6 +472,8 @@ Lighting dramatically impacts mood and quality:
 - **Symmetry**: Balanced, harmonious composition
 - **Negative Space**: Empty space emphasizing subject
 
+---
+
 ## Quality & Technical Parameters
 
 ### Resolution & Detail
@@ -482,6 +494,8 @@ Lighting dramatically impacts mood and quality:
 - `ray tracing`, `global illumination`, `ambient occlusion`
 - `physically based rendering`, `PBR materials`
 
+---
+
 ## Negative Prompts
 
 Specify what to avoid for better results:
@@ -500,6 +514,8 @@ Specify what to avoid for better results:
 Prompt: Beautiful mountain landscape at sunset, photorealistic, 8K
 Negative: blurry, low quality, overexposed, distorted, watermark
 ```
+
+---
 
 ## Platform-Specific Tips
 
@@ -527,6 +543,8 @@ Negative: blurry, low quality, overexposed, distorted, watermark
 - Use LoRA models for specific styles
 - Upscale with SD Upscale or Real-ESRGAN
 
+---
+
 ## Best Practices
 
 ### Do's
@@ -547,6 +565,8 @@ Negative: blurry, low quality, overexposed, distorted, watermark
 - ❌ Ignore composition principles
 - ❌ Forget aspect ratio considerations
 - ❌ Use copyrighted character names (without permission)
+
+---
 
 ## Prompt Templates
 
@@ -582,6 +602,8 @@ commercial quality, high resolution, marketing image
 highly detailed, [technical quality], concept art
 ```
 
+---
+
 ## Advanced Techniques
 
 ### Prompt Weighting
@@ -609,6 +631,8 @@ Combine artistic styles:
 
 - `anime style::0.5 watercolor::0.3 photorealistic::0.2`
 
+---
+
 ## Common Pitfalls
 
 1. **Too Many Concepts**: Focus on 1-3 main elements
@@ -617,6 +641,8 @@ Combine artistic styles:
 4. **Generic Descriptions**: "Beautiful scene" is too vague
 5. **Ignoring Negative Prompts**: They significantly improve quality
 
+---
+
 ## Resources & Inspiration
 
 - **Prompt Libraries**: Lexica.art, PromptHero, OpenArt
@@ -624,6 +650,8 @@ Combine artistic styles:
 - **Communities**: Reddit (r/StableDiffusion, r/midjourney), Discord servers
 - **Tutorials**: YouTube channels, platform documentation
 - **Model Cards**: Read capabilities and limitations of specific models
+
+---
 
 ## Examples
 
@@ -716,6 +744,8 @@ Dramatic neon-noir lighting with intense red glow and deep teal shadows. Dark sm
 ```
 
 ![Results](/images/ai/result_example3.png)
+
+---
 
 ## Conclusion
 

@@ -12,6 +12,8 @@ Prompts are the primary interface through which humans communicate with AI langu
 
 This guide introduces the fundamental concepts of prompts and prompt engineering, setting the foundation for more advanced techniques covered in subsequent sections.
 
+---
+
 ## What are Prompts?
 
 A **prompt** is any text input you provide to an AI language model to elicit a specific response or behavior. It's the instruction, question, or context you give the model to guide its output. Think of a prompt as a conversation starter, a task assignment, or a detailed specification—all rolled into one.
@@ -81,6 +83,8 @@ When you submit a prompt to a language model:
 6. **Decoding**: Tokens are converted back to readable text
 
 Understanding this process helps you craft better prompts that align with how models "think."
+
+---
 
 ## Why Prompts Matter
 
@@ -163,6 +167,8 @@ bounce back next quarter.
 ```
 
 Same information, completely different delivery based on the prompt.
+
+---
 
 ## Types of Prompts
 
@@ -436,6 +442,8 @@ Do NOT:
 - Safety-critical applications
 - Quality assurance
 
+---
+
 ## Basic Prompt Structure
 
 Effective prompts typically follow a clear structure, though the complexity varies based on the task.
@@ -553,6 +561,8 @@ A journalism-inspired approach to comprehensive prompts:
 - **When**: When/timeframe considerations?
 - **Why**: Why is this needed (purpose/goal)?
 - **How**: How should it be formatted/delivered?
+
+---
 
 ## Common Use Cases
 
@@ -822,6 +832,8 @@ Include:
 Format: Markdown compatible with Sphinx/MkDocs.
 ```
 
+---
+
 ## Best Practices for Beginners
 
 ### Start Simple, Then Iterate
@@ -907,6 +919,8 @@ Explain machine learning:
 - Version 3: For a computer science student
 ```
 
+---
+
 ## Common Pitfalls to Avoid
 
 ### Vague or Ambiguous Prompts
@@ -980,6 +994,8 @@ these columns: Company Name, Key Product, Pricing, Target Market, Strengths,
 Weaknesses. Add a summary paragraph below the table.
 ```
 
+---
+
 ## Getting Started: Your First Prompts
 
 ### Exercise 1: Simple Information Retrieval
@@ -1017,6 +1033,8 @@ Suggest 3 event ideas that:
 For each idea, include: logistics, materials needed, and why it works for 
 remote teams.
 ```
+
+---
 
 ## Next Steps
 
