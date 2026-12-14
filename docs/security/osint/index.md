@@ -244,6 +244,18 @@ Username and email enumeration helps map digital footprints across multiple plat
 - Communication (Skype, Telegram, Discord)
 - Creative (YouTube, Twitch, DeviantArt)
 
+### UserSearch
+
+**Purpose**: [UserSearch](https://usersearch.com/) gives professional investigators access to public and premium data for username, email and phone research in one platform.
+
+**Access:**
+
+- Some username searches work without an account.
+- Full access requires an approved professional account for users aged 18 or older.
+- Premium data is paid.
+
+**Use**: Choose the identifier relevant to an authorized investigation and corroborate any matches with independent evidence before attributing an account to a person.
+
 ### Maigret
 
 **Description**: Command-line OSINT tool for collecting digital footprints across platforms.
